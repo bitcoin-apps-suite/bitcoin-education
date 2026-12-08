@@ -1,10 +1,12 @@
 import React from 'react';
 import './PlatformPage.css';
 import Footer from '../components/Footer';
+import { Amendments, AmendmentMark } from '../components/Amendments';
 
 const PlatformPage: React.FC = () => {
   return (
     <div className="platform-page">
+      <Amendments items={["Bitcoin Education isn't regulated by any EU or UK regulator and isn't a securities platform."]} />
       <div className="platform-header">
         <h1>Bitcoin Education Platform</h1>
         <p className="tagline">Write Once, Preserve Forever on the Blockchain</p>
@@ -86,7 +88,7 @@ const PlatformPage: React.FC = () => {
           <div className="feature">
             <div className="feature-icon">🌍</div>
             <h3>Global Publishing Network</h3>
-            <p>Publish to a legally compliant, scalable network that respects both creators and law</p>
+            <p><del>Publish to a legally compliant, scalable network that respects both creators and law</del> <AmendmentMark n={1} /></p>
           </div>
           <div className="feature">
             <div className="feature-icon">💰</div>
